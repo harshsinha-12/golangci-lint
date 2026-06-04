@@ -69,6 +69,7 @@ _Released on 2026-03-22_
 _Released on 2026-03-10_
 
 1. Linters bug fixes
+   * `gosec`: fix false positives like G602 reported on valid variadic argument indexing with fallthrough-based length guards
    * `gosec`: from v2.24.7 to 619ce2117e08
 
 ### v2.11.2
